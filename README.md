@@ -32,6 +32,10 @@ The genome resource supports studies of population structure, geographic and hos
 
 The first section of the genome-to-strain mapping identifies the 61 study assemblies from PRJNA985555, using their versioned GenBank accessions. Subsequent sections identify comparator genomes. The [assembly commands](09_unicycler_assemblies/commands.sh) record the SRA run accessions used for assembly; consult the published article and BioProject for isolate-level sequencing metadata.
 
+### Additional sequencing of Serbian Xcc isolates
+
+Further genome sequencing of *X. campestris* pv. *campestris* isolates from Serbia has been undertaken since publication of the 2024 article. These additional datasets are deposited under the same [BioProject PRJNA985555](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA985555). As of 10 December 2026, the [raw sequencing reads](https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA985555) are publicly available, and the corresponding genome assemblies are expected to be released by NCBI in the following few days. These additional isolates are distinct from the original 61-isolate cohort documented in the published article and the analyses described below.
+
 ## Overview of the computational analyses
 
 ```mermaid
