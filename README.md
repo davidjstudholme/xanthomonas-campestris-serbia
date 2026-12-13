@@ -36,6 +36,20 @@ The first section of the genome-to-strain mapping identifies the 61 study assemb
 
 Further genome sequencing of *X. campestris* pv. *campestris* isolates from Serbia has been undertaken since publication of the 2024 article. These additional datasets are deposited under the same [BioProject PRJNA985555](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA985555). As of 10 December 2026, the [raw sequencing reads](https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA985555) are publicly available, and the corresponding genome assemblies are expected to be released by NCBI in the following few days. These additional isolates are distinct from the original 61-isolate cohort documented in the published article and the analyses described below.
 
+### Related Serbian Xcc deposits under PRJNA1437458
+
+GenBank correspondence received on 13 December 2026 confirms release of five Serbian Xcc genomes in submission SUB16091346 ("Xcc from Serbia"), under [PRJNA1437458](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1437458).
+
+| Isolate | NCPPB | BioSample | WGS master accession |
+| --- | --- | --- | --- |
+| Xc6 | 4678 | SAMN56511383 | [JCHROI000000000](https://www.ncbi.nlm.nih.gov/nuccore/JCHROI000000000) |
+| Xc9 | 4679 | SAMN56511384 | [JCHROH000000000](https://www.ncbi.nlm.nih.gov/nuccore/JCHROH000000000) |
+| Xc23 | 4680 | SAMN56511385 | [JCHROG000000000](https://www.ncbi.nlm.nih.gov/nuccore/JCHROG000000000) |
+| Xc27 | 4681 | SAMN56511386 | [JCHROF000000000](https://www.ncbi.nlm.nih.gov/nuccore/JCHROF000000000) |
+| Xc318 | 4682 | SAMN56511387 | [JCHROE000000000](https://www.ncbi.nlm.nih.gov/nuccore/JCHROE000000000) |
+
+Public database propagation, GCA accessions and relationships to earlier assemblies remain to be verified. These records are not counted as additional unique isolates in the published cohort. See the [assembly repository release inventory](https://github.com/davidjstudholme/assembling-bacterial-genomes/blob/main/ncbi_release_2026-12-13.tsv).
+
 ## Overview of the computational analyses
 
 ```mermaid
