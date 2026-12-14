@@ -145,3 +145,7 @@ The archived computational resource is available at https://doi.org/10.5281/zeno
 ## Contact
 
 For questions concerning the computational analyses, contact David J. Studholme or open a [GitHub issue](https://github.com/davidjstudholme/xanthomonas-campestris-serbia/issues).
+
+---
+
+[David J. Studholme](https://github.com/davidjstudholme) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
